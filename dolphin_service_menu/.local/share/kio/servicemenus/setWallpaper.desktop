@@ -23,4 +23,4 @@ Exec=pkexec ffmpeg -i "%f"  -y /usr/share/sddm/themes/silent/backgrounds/default
 [Desktop Action setGrub]
 Name=set GRUB background(grub wallpaper)
 Icon=image
-Exec=pkexec ffmpeg -i "%f"  -y /boot/grub/themes/CyberGRUB-2077/background.png
+Exec=pkexec ffmpeg -i "%f"  -y /boot/grub/themes/OsageChan_Grub/background.png
